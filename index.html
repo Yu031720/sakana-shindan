@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>さかな診断 | あなたの性格にぴったりの魚がわかる無料診断</title>
+<meta name="description" content="24の質問に答えるだけで、あなたの性格にぴったりの「さかな」タイプがわかる無料診断コンテンツです。16種類のさかなタイプからあなたのタイプを診断します。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐟</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ocean-bg" aria-hidden="true">
+  <span class="bubble b1"></span>
+  <span class="bubble b2"></span>
+  <span class="bubble b3"></span>
+  <span class="bubble b4"></span>
+  <span class="bubble b5"></span>
+</div>
+
+<main class="app">
+
+  <!-- Start Screen -->
+  <section id="screen-start" class="screen active">
+    <div class="card">
+      <div class="hero-emoji">🐟🐠🐡</div>
+      <h1>さかな診断</h1>
+      <p class="lead">24の質問であなたの性格を診断。<br>16種類の「さかなタイプ」の中から、あなたにそっくりな1匹が見つかります。</p>
+      <button id="btn-start" class="btn-primary">診断をはじめる（約2分）</button>
+      <p class="note">※本診断はエンターテインメント目的で独自に制作したコンテンツです。医学的・心理学的な診断ではありません。</p>
+    </div>
+  </section>
+
+  <!-- Quiz Screen -->
+  <section id="screen-quiz" class="screen">
+    <div class="card">
+      <div class="progress-wrap">
+        <div class="progress-bar"><div id="progress-fill" class="progress-fill"></div></div>
+        <div id="progress-label" class="progress-label">1 / 24</div>
+      </div>
+      <h2 id="question-text" class="question-text"></h2>
+      <div id="answer-buttons" class="answer-buttons">
+        <button class="answer-btn" data-value="1">当てはまらない</button>
+        <button class="answer-btn" data-value="2">やや当てはまらない</button>
+        <button class="answer-btn" data-value="3">どちらともいえない</button>
+        <button class="answer-btn" data-value="4">やや当てはまる</button>
+        <button class="answer-btn" data-value="5">当てはまる</button>
+      </div>
+      <button id="btn-back" class="btn-text">← 前の質問に戻る</button>
+    </div>
+  </section>
+
+  <!-- Result Screen -->
+  <section id="screen-result" class="screen">
+    <div class="card">
+      <p class="result-kicker">あなたにそっくりな、さかなは…</p>
+      <div id="result-emoji" class="result-emoji"></div>
+      <h2 id="result-name" class="result-name"></h2>
+      <p id="result-catch" class="result-catch"></p>
+      <p id="result-code" class="result-code"></p>
+      <p id="result-desc" class="result-desc"></p>
+      <div class="share-row">
+        <button id="btn-share-x" class="btn-secondary">Xでシェアする</button>
+        <button id="btn-copy" class="btn-secondary">結果をコピー</button>
+      </div>
+      <button id="btn-retry" class="btn-text">もう一度診断する</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>© 2026 さかな診断 — 本サイトは個人が制作した非公式のエンタメ診断です。</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
